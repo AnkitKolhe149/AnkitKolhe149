@@ -124,8 +124,7 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**So what's a set of predefined steps the government might take to preserve the environment?**
-*An Al-Gore-ithm.*
+**If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.**
 
 📅 _2026-11-29_
 <!-- daily-joke:end -->
