@@ -123,13 +123,8 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**The six stages of debugging:
-1. That can't happen.
-2. That doesn't happen on my machine.
-3. That shouldn't happen.
-4. Why does that happen?
-5. Oh, I see.
-6. How did that ever work?**
+**Why did the programmer quit his job?**
+*Because he didn't get arrays.*
 
-📅 _2026-11-29_
+📅 _2026-11-30_
 <!-- daily-joke:end -->
