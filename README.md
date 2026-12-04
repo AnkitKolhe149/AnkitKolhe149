@@ -123,8 +123,8 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**Why did the programmer quit his job?**
-*Because he didn't get arrays.*
+**What do you get if you lock a monkey in a room with a typewriter for 8 hours?**
+*A regular expression.*
 
-📅 _2026-11-30_
+📅 _2026-12-04_
 <!-- daily-joke:end -->
