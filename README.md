@@ -123,8 +123,7 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**What do you get if you lock a monkey in a room with a typewriter for 8 hours?**
-*A regular expression.*
+**There are only 10 kinds of people in this world: those who know binary and those who don't.**
 
-📅 _2026-12-04_
+📅 _2026-12-05_
 <!-- daily-joke:end -->
