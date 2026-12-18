@@ -123,7 +123,8 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**There are only 10 kinds of people in this world: those who know binary and those who don't.**
+**.NET developers are picky when it comes to food.**
+*They only like chicken NuGet.*
 
-📅 _2026-12-05_
+📅 _2026-12-18_
 <!-- daily-joke:end -->
