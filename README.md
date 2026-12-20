@@ -123,8 +123,9 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**.NET developers are picky when it comes to food.**
-*They only like chicken NuGet.*
+**"Can I tell you a TCP joke?"
+"Please tell me a TCP joke."
+"OK, I'll tell you a TCP joke."**
 
-📅 _2026-12-18_
+📅 _2026-12-20_
 <!-- daily-joke:end -->
