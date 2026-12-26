@@ -123,9 +123,8 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**"Can I tell you a TCP joke?"
-"Please tell me a TCP joke."
-"OK, I'll tell you a TCP joke."**
+**Why are Assembly programmers always soaking wet?**
+*They work below C-level.*
 
-📅 _2026-12-20_
+📅 _2026-12-26_
 <!-- daily-joke:end -->
