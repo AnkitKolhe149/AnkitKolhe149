@@ -123,8 +123,7 @@ You can click the Preview link to take a look at your changes.
 ### 😄 Daily Joke
 
 <!-- daily-joke:start -->
-**Why are Assembly programmers always soaking wet?**
-*They work below C-level.*
+**Your mama's so FAT she can't save files bigger than 4GB.**
 
-📅 _2026-12-26_
+📅 _2026-12-28_
 <!-- daily-joke:end -->
